@@ -1,0 +1,246 @@
+.wrapper {
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  animation: slideIn 0.3s ease both;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(16px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* ── Imatge ──────────────────────────────────────────────────────────── */
+.imatgeWrapper {
+  width: 100%;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--c-border);
+  background: #f5f3ef;
+}
+
+.imatge {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.imatge:hover {
+  transform: scale(1.02);
+}
+
+.imatgePeu {
+  font-size: 0.7rem;
+  color: var(--c-text-3);
+  padding: 6px 10px;
+  border-top: 1px solid var(--c-border);
+  background: #faf9f7;
+  font-style: italic;
+}
+
+/* ── Text pregunta ───────────────────────────────────────────────────── */
+.textPregunta {
+  font-size: clamp(1rem, 3.5vw, 1.15rem);
+  font-weight: 600;
+  color: var(--c-text);
+  line-height: 1.55;
+  padding: 4px 0;
+}
+
+/* ── Opcions ─────────────────────────────────────────────────────────── */
+.opcions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.opcioBtn {
+  width: 100%;
+  padding: 14px 18px;
+  background: var(--c-surface);
+  border: 1.5px solid var(--c-border);
+  border-radius: var(--radius-md);
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--c-text);
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: background var(--transition), border-color var(--transition),
+              transform var(--transition), box-shadow var(--transition);
+  line-height: 1.45;
+}
+
+.opcioBtn:hover:not(:disabled) {
+  background: #fdf6ee;
+  border-color: var(--c-accent-2);
+  transform: translateX(3px);
+  box-shadow: var(--shadow-sm);
+}
+
+.opcioBtn:disabled {
+  cursor: default;
+}
+
+/* Correcta triada */
+.correcta {
+  background: #f0fdf4 !important;
+  border-color: var(--c-green) !important;
+  color: #166534 !important;
+  font-weight: 600 !important;
+  animation: pulse 0.4s ease;
+}
+
+/* Correcta no triada (es revela) */
+.correctaHidden {
+  background: #f0fdf4 !important;
+  border-color: #86efac !important;
+  color: #166534 !important;
+  opacity: 0.75;
+}
+
+/* Incorrecta triada */
+.incorrecta {
+  background: #fef2f2 !important;
+  border-color: var(--c-red) !important;
+  color: #991b1b !important;
+  animation: shake 0.4s ease;
+}
+
+/* Opcions que no s'han triat (s'enfosqueixen) */
+.dimmed {
+  opacity: 0.35;
+}
+
+@keyframes pulse {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.02); }
+  100% { transform: scale(1); }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20%       { transform: translateX(-6px); }
+  40%       { transform: translateX(6px); }
+  60%       { transform: translateX(-4px); }
+  80%       { transform: translateX(4px); }
+}
+
+/* ── Opcions especials ───────────────────────────────────────────────── */
+.opcioBtnNoEntra {
+  border-style: dashed;
+  color: var(--c-text-3);
+  font-size: 0.875rem;
+  font-style: italic;
+}
+
+.opcioBtnNoEntra:hover:not(:disabled) {
+  background: #f9f9f9;
+  border-color: var(--c-text-3);
+  color: var(--c-text-2);
+}
+
+.noEntraTriada {
+  background: #f5f5f5 !important;
+  border-color: #ccc !important;
+  opacity: 0.6;
+}
+
+.opcioBtnInfo {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+  color: var(--c-blue);
+  font-size: 0.875rem;
+}
+
+.opcioBtnInfo:hover:not(:disabled) {
+  background: #dbeafe;
+  border-color: var(--c-blue);
+  color: #1e40af;
+  transform: translateX(3px);
+}
+
+.infoIcon, .noEntraIcon {
+  flex-shrink: 0;
+  font-size: 1rem;
+}
+
+/* ── Feedback ─────────────────────────────────────────────────────────── */
+.feedback {
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  animation: fadeIn 0.3s ease both;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.feedbackCorrecte {
+  background: #f0fdf4;
+  border: 1.5px solid #86efac;
+}
+
+.feedbackError {
+  background: #fef2f2;
+  border: 1.5px solid #fca5a5;
+}
+
+.feedbackIcon {
+  font-size: 1.5rem;
+}
+
+.feedbackCorrecta {
+  font-size: 0.875rem;
+  color: var(--c-text-2);
+}
+
+.feedbackExplicacio {
+  font-size: 0.88rem;
+  color: var(--c-text-2);
+  line-height: 1.6;
+}
+
+/* ── Botó Següent ────────────────────────────────────────────────────── */
+.btnSeguent {
+  align-self: flex-end;
+  padding: 10px 22px;
+  background: var(--c-text);
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  transition: background var(--transition), transform var(--transition);
+  margin-top: 4px;
+}
+
+.btnSeguent:hover {
+  background: #333;
+  transform: translateX(2px);
+}
+
+/* ── Responsive ─────────────────────────────────────────────────────── */
+@media (max-width: 480px) {
+  .imatge {
+    height: 150px;
+  }
+
+  .opcioBtn {
+    padding: 12px 14px;
+    font-size: 0.9rem;
+  }
+
+  .feedback {
+    padding: 14px 16px;
+  }
+}

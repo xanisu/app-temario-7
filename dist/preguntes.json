@@ -1,0 +1,654 @@
+{
+  "preguntes": [
+    {
+      "id": 1,
+      "pregunta": "Com s'anomenava el sistema de manipulació electoral que garantia l'alternança artificial entre liberals i conservadors durant la Restauració?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Retrato_de_Alfonso_XIII_de_Espa%C3%B1a.jpg/320px-Retrato_de_Alfonso_XIII_de_Espa%C3%B1a.jpg",
+      "imatge_alt": "Retrat d'Alfons XIII, rei durant la Restauració",
+      "opcions_reals": [
+        { "text": "El caciquisme (torn de partits)", "correcta": true },
+        { "text": "El sistema parlamentari federal", "correcta": false },
+        { "text": "La monarquia absoluta borbònica", "correcta": false }
+      ],
+      "explicacio": "El caciquisme era la pràctica de manipulació electoral que garantia l'alternança pactada (torn de partits) entre el Partit Liberal i el Partit Conservador, sostinguda pel frau i la corrupció dels cacics locals.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Caciquisme"
+    },
+    {
+      "id": 2,
+      "pregunta": "Quin any es va produir la Setmana Tràgica de Barcelona, una revolta popular contra el reclutament de reservistes per a la guerra del Marroc?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Semana_tr%C3%A0gica_de_Barcelona.jpg/320px-Semana_tr%C3%A0gica_de_Barcelona.jpg",
+      "imatge_alt": "Barricades durant la Setmana Tràgica de Barcelona",
+      "opcions_reals": [
+        { "text": "1909", "correcta": true },
+        { "text": "1917", "correcta": false },
+        { "text": "1923", "correcta": false }
+      ],
+      "explicacio": "La Setmana Tràgica (26 juliol - 2 agost de 1909) va ser una revolta popular a Barcelona contra el reclutament forçós de reservistes per a la guerra del Marroc. Va ser reprimida durament i va tenir un gran impacte polític.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Setmana_Tr%C3%A0gica"
+    },
+    {
+      "id": 3,
+      "pregunta": "Quin va ser el gran desastre militar espanyol al Marroc el 1921, que va precipitar una crisi política profunda?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/DesastreAnnual.jpg/320px-DesastreAnnual.jpg",
+      "imatge_alt": "Imatge relacionada amb el Desastre d'Annual",
+      "opcions_reals": [
+        { "text": "El Desastre d'Annual", "correcta": true },
+        { "text": "La Batalla del Barranco del Lobo", "correcta": false },
+        { "text": "El Desastre de Santiago de Cuba", "correcta": false }
+      ],
+      "explicacio": "El Desastre d'Annual (juliol 1921) va suposar la derrota de milers de soldats espanyols al Rif marroquí, amb unes 10.000 baixes. Va generar una profunda crisi política i va ser un dels factors que van portar al cop d'estat de Primo de Rivera.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Desastre_d%27Annual"
+    },
+    {
+      "id": 4,
+      "pregunta": "Qui era el rei d'Espanya que va regnar des del 1902 i que va donar suport al cop d'estat de Primo de Rivera el 1923?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Retrato_de_Alfonso_XIII_de_Espa%C3%B1a.jpg/320px-Retrato_de_Alfonso_XIII_de_Espa%C3%B1a.jpg",
+      "imatge_alt": "Retrat oficial d'Alfons XIII d'Espanya",
+      "opcions_reals": [
+        { "text": "Alfons XIII", "correcta": true },
+        { "text": "Alfons XII", "correcta": false },
+        { "text": "Ferran VII", "correcta": false }
+      ],
+      "explicacio": "Alfons XIII va regnar des del 1902 fins al 1931. El seu suport al cop d'estat del general Primo de Rivera el 1923 va ser decisiu, però va acabar pagant-ho políticament quan la República es va proclamar el 1931 i va haver d'abandonar el país.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Alfons_XIII_d%27Espanya"
+    },
+    {
+      "id": 5,
+      "pregunta": "Quins dos partits s'alternaven al poder durant la Restauració borbònica gràcies al sistema del caciquisme?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Retrato_de_Alfonso_XIII_de_Espa%C3%B1a.jpg/320px-Retrato_de_Alfonso_XIII_de_Espa%C3%B1a.jpg",
+      "imatge_alt": "Retrat d'Alfons XIII d'Espanya",
+      "opcions_reals": [
+        { "text": "El Partit Liberal i el Partit Conservador", "correcta": true },
+        { "text": "El PSOE i el Partit Republicà", "correcta": false },
+        { "text": "La Lliga Regionalista i el Partit Radical", "correcta": false }
+      ],
+      "explicacio": "El sistema de la Restauració es basava en l'alternança pactada (torn de partits) entre liberals (Sagasta i Romanones) i conservadors (Cánovas del Castillo i Maura), sostinguda pel frau electoral i el caciquisme.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Restauraci%C3%B3_borbònica"
+    },
+    {
+      "id": 6,
+      "pregunta": "Com s'anomena el període de violència i assassinats entre militants obrers i patronals a Barcelona entre 1919 i 1923?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/CNT_poster.jpg/320px-CNT_poster.jpg",
+      "imatge_alt": "Cartell de la CNT, sindicat anarquista protagonista del pistolerisme",
+      "opcions_reals": [
+        { "text": "El «Pistolerisme»", "correcta": true },
+        { "text": "La Setmana Tràgica", "correcta": false },
+        { "text": "La Revolució d'Astúries", "correcta": false }
+      ],
+      "explicacio": "El «Pistolerisme» (1919-1923) va ser un període de gran conflictivitat social a Barcelona, amb enfrontaments violents entre militants anarquistes de la CNT i pistolers contractats per la patronal, que va suposar centenars de morts.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Pistolerisme"
+    },
+    {
+      "id": 7,
+      "pregunta": "Quin any va donar el cop d'estat el general Miguel Primo de Rivera, instaurant una dictadura a Espanya?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Miguel_Primo_de_Rivera.jpg/320px-Miguel_Primo_de_Rivera.jpg",
+      "imatge_alt": "El general Miguel Primo de Rivera, dictador d'Espanya (1923-1930)",
+      "opcions_reals": [
+        { "text": "1923", "correcta": true },
+        { "text": "1921", "correcta": false },
+        { "text": "1930", "correcta": false }
+      ],
+      "explicacio": "El setembre de 1923, el general Miguel Primo de Rivera va donar un cop d'estat amb el suport del rei Alfons XIII. Va suspendre la Constitució, va dissoldre les Corts i va prohibir els partits polítics i sindicats.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Dictadura_de_Primo_de_Rivera"
+    },
+    {
+      "id": 8,
+      "pregunta": "Quines mesures principals va adoptar la dictadura de Primo de Rivera quan va arribar al poder?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Miguel_Primo_de_Rivera.jpg/320px-Miguel_Primo_de_Rivera.jpg",
+      "imatge_alt": "Miguel Primo de Rivera en uniforme militar",
+      "opcions_reals": [
+        { "text": "Va suspendre la Constitució i va dissoldre els partits polítics", "correcta": true },
+        { "text": "Va convocar eleccions generals lliures i democràtiques", "correcta": false },
+        { "text": "Va concedir l'autonomia plena a Catalunya i el País Basc", "correcta": false }
+      ],
+      "explicacio": "La dictadura de Primo de Rivera va suprimir la Constitució de 1876, va dissoldre les Corts, va prohibir els partits polítics i va suprimir les llibertats públiques. A Catalunya, va prohibir l'ús públic del català i va suprimir la Mancomunitat.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Dictadura_de_Primo_de_Rivera"
+    },
+    {
+      "id": 9,
+      "pregunta": "Quin any es va crear la Mancomunitat de Catalunya, primera institució d'autogovern català del segle XX?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Enric_Prat_de_la_Riba.jpg/320px-Enric_Prat_de_la_Riba.jpg",
+      "imatge_alt": "Enric Prat de la Riba, primer president de la Mancomunitat de Catalunya",
+      "opcions_reals": [
+        { "text": "1914", "correcta": true },
+        { "text": "1907", "correcta": false },
+        { "text": "1923", "correcta": false }
+      ],
+      "explicacio": "La Mancomunitat de Catalunya es va crear el 1914 com a unió de les quatre diputacions provincials catalanes. El primer president va ser Enric Prat de la Riba, i va impulsar infraestructures, cultura i educació fins que la dictadura de Primo de Rivera la va suprimir el 1925.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Mancomunitat_de_Catalunya"
+    },
+    {
+      "id": 10,
+      "pregunta": "Qui va ser el primer president de la Diputació de Barcelona que va presidir la Mancomunitat i va impulsar el catalanisme cultural?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Enric_Prat_de_la_Riba.jpg/320px-Enric_Prat_de_la_Riba.jpg",
+      "imatge_alt": "Enric Prat de la Riba, polític catalanista",
+      "opcions_reals": [
+        { "text": "Enric Prat de la Riba", "correcta": true },
+        { "text": "Francesc Macià", "correcta": false },
+        { "text": "Lluís Companys", "correcta": false }
+      ],
+      "explicacio": "Enric Prat de la Riba va ser elegit president de la Diputació de Barcelona el 1907 i primer president de la Mancomunitat el 1914. Va ser un dels principals ideòlegs del catalanisme i va impulsar la llengua i cultura catalanes des de les institucions.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Enric_Prat_de_la_Riba"
+    },
+    {
+      "id": 11,
+      "pregunta": "Quin any es va crear la Solidaritat Catalana, una coalició de partits catalans per defensar els interessos de Catalunya?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Enric_Prat_de_la_Riba.jpg/320px-Enric_Prat_de_la_Riba.jpg",
+      "imatge_alt": "Enric Prat de la Riba, figura clau del catalanisme del s.XX",
+      "opcions_reals": [
+        { "text": "1907", "correcta": true },
+        { "text": "1914", "correcta": false },
+        { "text": "1899", "correcta": false }
+      ],
+      "explicacio": "La Solidaritat Catalana es va crear el 1907 com a coalició de partits catalans de diferent ideologia (des de la Lliga fins als republicans) per defensar Catalunya davant el govern espanyol, especialment arran de la Llei de Jurisdiccions.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Solidaritat_Catalana"
+    },
+    {
+      "id": 12,
+      "pregunta": "Quin va ser el principal partit catalanista conservador durant el primer terç del segle XX, fundat per Prat de la Riba?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Enric_Prat_de_la_Riba.jpg/320px-Enric_Prat_de_la_Riba.jpg",
+      "imatge_alt": "Enric Prat de la Riba, fundador de la Lliga Regionalista",
+      "opcions_reals": [
+        { "text": "La Lliga Regionalista", "correcta": true },
+        { "text": "Esquerra Republicana de Catalunya (ERC)", "correcta": false },
+        { "text": "Acció Catalana", "correcta": false }
+      ],
+      "explicacio": "La Lliga Regionalista va ser el principal partit catalanista conservador durant el primer terç del s. XX, fundat el 1901. Va ser la força hegemònica del catalanisme fins que l'ERC la va desplaçar amb la proclamació de la República el 1931.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Lliga_Regionalista"
+    },
+    {
+      "id": 13,
+      "pregunta": "D'on provenia principalment la immigració que va arribar a Catalunya durant el primer terç del segle XX?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Immigraci%C3%B3_a_Catalunya.jpg/320px-Immigraci%C3%B3_a_Catalunya.jpg",
+      "imatge_alt": "Immigrants treballadors a Catalunya a principis del s.XX",
+      "opcions_reals": [
+        { "text": "Múrcia, Aragó, Galícia i Almeria", "correcta": true },
+        { "text": "Madrid, Toledo i Castella la Vella", "correcta": false },
+        { "text": "Andalusia i el País Basc", "correcta": false }
+      ],
+      "explicacio": "La industrialització de Catalunya va atraure una gran onada migratòria principalment des de Múrcia, Aragó, Galícia i Almeria. Aquest creixement demogràfic va provocar l'expansió de ciutats com Badalona, l'Hospitalet i Sabadell.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Immigraci%C3%B3_a_Catalunya"
+    },
+    {
+      "id": 14,
+      "pregunta": "Quin tipus d'eleccions va portar a la proclamació de la Segona República Espanyola el 1931?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Proclamaci%C3%B3n_Segunda_Rep%C3%BAblica.jpg/320px-Proclamaci%C3%B3n_Segunda_Rep%C3%BAblica.jpg",
+      "imatge_alt": "Proclamació de la Segona República Espanyola, abril de 1931",
+      "opcions_reals": [
+        { "text": "Eleccions municipals (12 d'abril de 1931)", "correcta": true },
+        { "text": "Eleccions generals al Congrés dels Diputats", "correcta": false },
+        { "text": "Un referèndum sobre la forma d'Estat", "correcta": false }
+      ],
+      "explicacio": "Les eleccions municipals del 12 d'abril de 1931 van ser interpretades com un plebiscit sobre la monarquia. Els partits republicans van guanyar a les grans ciutats i capitals, i Alfons XIII va abandonar el país. El 14 d'abril es va proclamar la Segona República.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Eleccions_municipals_espanyoles_de_1931"
+    },
+    {
+      "id": 15,
+      "pregunta": "Quin dia es va proclamar la Segona República Espanyola?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Proclamaci%C3%B3n_Segunda_Rep%C3%BAblica.jpg/320px-Proclamaci%C3%B3n_Segunda_Rep%C3%BAblica.jpg",
+      "imatge_alt": "Celebracions populars per la proclamació de la República",
+      "opcions_reals": [
+        { "text": "14 d'abril de 1931", "correcta": true },
+        { "text": "12 d'abril de 1931", "correcta": false },
+        { "text": "1 de maig de 1931", "correcta": false }
+      ],
+      "explicacio": "El 14 d'abril de 1931, dos dies després de les eleccions municipals, es va proclamar la Segona República Espanyola. Alfons XIII va marxar a l'exili aquell mateix dia sense abdicar formalment, per no enfrontar-se al poble.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Segona_Rep%C3%BAblica_Espanyola"
+    },
+    {
+      "id": 16,
+      "pregunta": "Qui va ser el president del Govern Provisional de la Segona República Espanyola el 1931?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Proclamaci%C3%B3n_Segunda_Rep%C3%BAblica.jpg/320px-Proclamaci%C3%B3n_Segunda_Rep%C3%BAblica.jpg",
+      "imatge_alt": "Govern Provisional de la Segona República, 1931",
+      "opcions_reals": [
+        { "text": "Niceto Alcalá-Zamora", "correcta": true },
+        { "text": "Manuel Azaña", "correcta": false },
+        { "text": "Indalecio Prieto", "correcta": false }
+      ],
+      "explicacio": "Niceto Alcalá-Zamora va presidir el Govern Provisional de la República des del 14 d'abril fins al desembre de 1931, quan va ser elegit president de la República. Manuel Azaña va ser el president del govern (primer ministre) durant el Bienni Reformista.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Niceto_Alca%C3%A0-Zamora"
+    },
+    {
+      "id": 17,
+      "pregunta": "Quina va ser una de les novetats principals de la Constitució republicana de 1931 en matèria de drets polítics?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Clara_Campoamor_1932.jpg/320px-Clara_Campoamor_1932.jpg",
+      "imatge_alt": "Clara Campoamor, defensora del sufragi femení a la República",
+      "opcions_reals": [
+        { "text": "El sufragi universal, incloent les dones per primera vegada", "correcta": true },
+        { "text": "La instauració d'una monarquia constitucional", "correcta": false },
+        { "text": "L'oficialitat exclusiva del catolicisme com a religió d'Estat", "correcta": false }
+      ],
+      "explicacio": "La Constitució del 1931 va reconèixer per primera vegada a Espanya el dret de vot de les dones. La diputada Clara Campoamor va ser la gran defensora del sufragi femení, aconseguint-lo malgrat l'oposició d'algunes diputades republicanes com Victoria Kent.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Constituci%C3%B3_espanyola_de_1931"
+    },
+    {
+      "id": 18,
+      "pregunta": "Quin principi de la Constitució del 1931 va provocar la major oposició per part de l'Església catòlica?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Clara_Campoamor_1932.jpg/320px-Clara_Campoamor_1932.jpg",
+      "imatge_alt": "Les Corts Constituents de la República debatent la Constitució",
+      "opcions_reals": [
+        { "text": "L'aconfessionalitat de l'Estat (el laïcisme)", "correcta": true },
+        { "text": "El sufragi universal femení", "correcta": false },
+        { "text": "La descentralització administrativa en autonomies", "correcta": false }
+      ],
+      "explicacio": "L'aconfessionalitat de l'Estat (laïcisme), que implicava la separació Església-Estat, la prohibició de les ordes religioses d'ensenyar i la legalització del divorci civil, va generar una oposició frontal de l'Església i els partits catòlics conservadors.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Constituci%C3%B3_espanyola_de_1931"
+    },
+    {
+      "id": 19,
+      "pregunta": "Qui va presidir el govern republicà durant el Bienni Reformista (1931-1933) i va impulsar les grans reformes?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Manuel_Aza%C3%B1a_Diaz.jpg/320px-Manuel_Aza%C3%B1a_Diaz.jpg",
+      "imatge_alt": "Manuel Azaña, president del govern durant el Bienni Reformista",
+      "opcions_reals": [
+        { "text": "Manuel Azaña", "correcta": true },
+        { "text": "Niceto Alcalá-Zamora", "correcta": false },
+        { "text": "Alejandro Lerroux", "correcta": false }
+      ],
+      "explicacio": "Manuel Azaña va presidir el govern republicà entre 1931 i 1933, durant el Bienni Reformista. Va impulsar la reforma agrària, la reforma militar, la política educativa laica i la llei de divorcil. Posteriorment va ser president de la República durant la guerra civil.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Manuel_Aza%C3%B1a"
+    },
+    {
+      "id": 20,
+      "pregunta": "Quin va ser el principal problema del camp espanyol que la República volia resoldre amb la Reforma Agrària?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Reforma_agraria_republica.jpg/320px-Reforma_agraria_republica.jpg",
+      "imatge_alt": "Jornalers agrícoles al camp espanyol durant la República",
+      "opcions_reals": [
+        { "text": "El latifundisme i les pèssimes condicions dels jornalers", "correcta": true },
+        { "text": "La manca d'infraestructures de reg i dessecació", "correcta": false },
+        { "text": "L'excés de producció agrícola que enfonsa els preus", "correcta": false }
+      ],
+      "explicacio": "El latifundisme del sud d'Espanya deixava milions de jornalers en condicions de misèria. La Reforma Agrària republicana volia redistribuir les terres dels grans propietaris (latifundistes) entre els camperols sense terra, però va topar amb l'oposició de la dreta.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Reforma_agr%C3%A0ria_de_la_Segona_Rep%C3%BAblica_Espanyola"
+    },
+    {
+      "id": 21,
+      "pregunta": "Quin organisme va crear la República per gestionar la Reforma Agrària?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Reforma_agraria_republica.jpg/320px-Reforma_agraria_republica.jpg",
+      "imatge_alt": "Escena del camp espanyol durant la Reforma Agrària",
+      "opcions_reals": [
+        { "text": "L'Institut de Reforma Agrària (IRA)", "correcta": true },
+        { "text": "El Consell d'Economia Nacional", "correcta": false },
+        { "text": "La Comissió Nacional del Treball", "correcta": false }
+      ],
+      "explicacio": "L'Institut de Reforma Agrària (IRA) va ser creat el 1932 per gestionar l'expropiació i redistribució de les terres dels latifundistes. La seva aplicació va ser molt lenta i insatisfactòria per als jornalers, que esperaven canvis ràpids.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Institut_de_Reforma_Agr%C3%A0ria"
+    },
+    {
+      "id": 22,
+      "pregunta": "Quins sectors socials s'oposaven amb més força a les reformes de la Segona República?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Clara_Campoamor_1932.jpg/320px-Clara_Campoamor_1932.jpg",
+      "imatge_alt": "Cartell polític de l'època republicana",
+      "opcions_reals": [
+        { "text": "L'Església, els partits conservadors i els grans terratinents", "correcta": true },
+        { "text": "Els anarquistes i els comunistes", "correcta": false },
+        { "text": "Els catalans i els bascos", "correcta": false }
+      ],
+      "explicacio": "L'oposició a les reformes republicanes venia principalment de l'Església (pel laïcisme), els partits conservadors i monàrquics (per la pèrdua de priviliegis), i els grans terratinents (per la Reforma Agrària). A l'altra banda, obrers i anarquistes criticaven les reformes per insuficients.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Bienni_reformista"
+    },
+    {
+      "id": 23,
+      "pregunta": "Quin any es va aprovar l'Estatut d'Autonomia de Catalunya, conegut com l'Estatut de Núria?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Francesc_Maci%C3%A0.jpg/320px-Francesc_Maci%C3%A0.jpg",
+      "imatge_alt": "Francesc Macià, president de la Generalitat republicana",
+      "opcions_reals": [
+        { "text": "1932", "correcta": true },
+        { "text": "1931", "correcta": false },
+        { "text": "1934", "correcta": false }
+      ],
+      "explicacio": "L'Estatut d'Autonomia de Catalunya (l'Estatut de Núria) va ser aprovat per les Corts espanyoles el setembre de 1932. Reconeixia Catalunya com a regió autònoma amb la seva pròpia Generalitat, Parlament, Tribunal de Cassació i la cooficialitat del català.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Estatut_de_Núria"
+    },
+    {
+      "id": 24,
+      "pregunta": "Qui va ser el primer president de la Generalitat republicana, que va proclamar la República Catalana el 14 d'abril de 1931?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Francesc_Maci%C3%A0.jpg/320px-Francesc_Maci%C3%A0.jpg",
+      "imatge_alt": "Francesc Macià, l'Avi, primer president de la Generalitat",
+      "opcions_reals": [
+        { "text": "Francesc Macià", "correcta": true },
+        { "text": "Lluís Companys", "correcta": false },
+        { "text": "Enric Prat de la Riba", "correcta": false }
+      ],
+      "explicacio": "Francesc Macià (\"l'Avi\") va proclamar la República Catalana el 14 d'abril de 1931, però davant la pressió del govern provisional espanyol va acceptar reconvertir-la en la Generalitat de Catalunya, com a pas previ a l'Estatut d'Autonomia. Va ser president fins a la seva mort el 1933.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Francesc_Maci%C3%A0"
+    },
+    {
+      "id": 25,
+      "pregunta": "Quin va ser el principal partit polític guanyador de les primeres eleccions al Parlament de Catalunya el 1932?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Francesc_Maci%C3%A0.jpg/320px-Francesc_Maci%C3%A0.jpg",
+      "imatge_alt": "Cartell electoral d'Esquerra Republicana de Catalunya",
+      "opcions_reals": [
+        { "text": "Esquerra Republicana de Catalunya (ERC)", "correcta": true },
+        { "text": "La Lliga Catalana", "correcta": false },
+        { "text": "Acció Catalana", "correcta": false }
+      ],
+      "explicacio": "L'Esquerra Republicana de Catalunya (ERC), fundada el 1931 per Francesc Macià i Lluís Companys, va ser el gran triomfador de les eleccions al Parlament de Catalunya. Va governar la Generalitat durant tota la República.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Esquerra_Republicana_de_Catalunya"
+    },
+    {
+      "id": 26,
+      "pregunta": "Quin president de la Generalitat va proclamar l'Estat Català dins la República Federal Espanyola el 6 d'octubre de 1934?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Llu%C3%ADs_Companys.jpg/320px-Llu%C3%ADs_Companys.jpg",
+      "imatge_alt": "Lluís Companys, president de la Generalitat (1933-1940)",
+      "opcions_reals": [
+        { "text": "Lluís Companys", "correcta": true },
+        { "text": "Francesc Macià", "correcta": false },
+        { "text": "Josep Tarradellas", "correcta": false }
+      ],
+      "explicacio": "El 6 d'octubre de 1934, el president Lluís Companys va proclamar l'Estat Català dins la República Federal Espanyola en resposta a l'entrada de la CEDA (dreta catòlica) al govern espanyol. L'aixecament va fracassar i Companys va ser detingut i condemnat.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Fets_del_sis_d%27octubre"
+    },
+    {
+      "id": 27,
+      "pregunta": "Quin va ser el resultat de les eleccions generals espanyoles de novembre de 1933?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Gil_Robles_CEDA.jpg/320px-Gil_Robles_CEDA.jpg",
+      "imatge_alt": "José María Gil-Robles, líder de la CEDA",
+      "opcions_reals": [
+        { "text": "Victòria de la dreta (CEDA i Partido Radical)", "correcta": true },
+        { "text": "Victòria del Front Popular d'esquerres", "correcta": false },
+        { "text": "Victòria del PSOE amb majoria absoluta", "correcta": false }
+      ],
+      "explicacio": "Les eleccions de novembre de 1933 van suposar la victòria de la dreta: la CEDA (Confederació Espanyola de Dretes Autònomes) de Gil-Robles i el Partido Radical de Lerroux. Això va iniciar el Bienni Negre (1933-35), un període de desmantellament de les reformes republicanes.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Bienni_negre"
+    },
+    {
+      "id": 28,
+      "pregunta": "Quin gran aixecament obrer va esclatar a Astúries l'octubre de 1934, reprimit militarment per l'exèrcit?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Revoluci%C3%B3n_de_Asturias_1934.jpg/320px-Revoluci%C3%B3n_de_Asturias_1934.jpg",
+      "imatge_alt": "Miners asturians durant la revolució d'octubre de 1934",
+      "opcions_reals": [
+        { "text": "La Revolució d'Astúries (octubre de 1934)", "correcta": true },
+        { "text": "La vaga general anarquista de Barcelona", "correcta": false },
+        { "text": "La insurrecció carlina al País Basc", "correcta": false }
+      ],
+      "explicacio": "La Revolució d'Astúries (octubre de 1934) va ser un aixecament dels miners asturians contra l'entrada de la CEDA al govern. Va ser reprimit durament per l'exèrcit, amb el general Francisco Franco coordinant les operacions. Va deixar unes 1.300 morts i milers de presos.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Revoluci%C3%B3_d%27Ast%C3%BAries_de_1934"
+    },
+    {
+      "id": 29,
+      "pregunta": "Quin va ser el nom de la coalició d'esquerres que va guanyar les eleccions espanyoles de febrer de 1936?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Manuel_Aza%C3%B1a_Diaz.jpg/320px-Manuel_Aza%C3%B1a_Diaz.jpg",
+      "imatge_alt": "Cartell del Front Popular a les eleccions de 1936",
+      "opcions_reals": [
+        { "text": "El Front Popular", "correcta": true },
+        { "text": "L'Aliança Republicana Nacional", "correcta": false },
+        { "text": "La Conjunció Republicano-Socialista", "correcta": false }
+      ],
+      "explicacio": "El Front Popular era una coalició electoral d'esquerres formada per republicans (ERC, Izquierda Republicana), socialistes (PSOE), comunistes (PCE) i altres forces. Va guanyar les eleccions de febrer de 1936, amb Manuel Azaña com a president de la República.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Front_Popular_(Espanya)"
+    },
+    {
+      "id": 30,
+      "pregunta": "Quin diputat monàrquic va ser assassinat el juliol de 1936, fet que va accelerar el cop d'estat militar?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Calvo_Sotelo.jpg/320px-Calvo_Sotelo.jpg",
+      "imatge_alt": "José Calvo Sotelo, polític monàrquic assassinat el juliol de 1936",
+      "opcions_reals": [
+        { "text": "José Calvo Sotelo", "correcta": true },
+        { "text": "José Antonio Primo de Rivera", "correcta": false },
+        { "text": "José María Gil-Robles", "correcta": false }
+      ],
+      "explicacio": "L'assassinat del diputat monàrquic José Calvo Sotelo el 13 de juliol de 1936 (per represàlia per l'assassinat del tinent Castillo) va ser l'espurna que va precipitar el cop d'estat del 17-18 de juliol, que ja estava preparat pels militars conspiradors.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Jos%C3%A9_Calvo_Sotelo"
+    },
+    {
+      "id": 31,
+      "pregunta": "Des d'on va partir el cop d'estat militar el 17-18 de juliol de 1936, inici de la Guerra Civil Espanyola?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Guerra_civil_espa%C3%B1ola.jpg/320px-Guerra_civil_espa%C3%B1ola.jpg",
+      "imatge_alt": "Mapa dels bàndols al inici de la Guerra Civil Espanyola",
+      "opcions_reals": [
+        { "text": "Des de Melilla (el Marroc espanyol)", "correcta": true },
+        { "text": "Des de Madrid", "correcta": false },
+        { "text": "Des de Pamplona", "correcta": false }
+      ],
+      "explicacio": "El cop d'estat va començar el 17 de juliol de 1936 a Melilla (Marroc espanyol) i es va estendre el 18 de juliol a la Península. Franco va volar des de les Canàries al Marroc per posar-se al capdavant de l'Exèrcit d'Àfrica, l'elit militar rebel.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Guerra_Civil_Espanyola"
+    },
+    {
+      "id": 32,
+      "pregunta": "Qui va ser el general que va liderar el cop d'estat del juliol de 1936 i que va governar Espanya com a dictador fins al 1975?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Francisco_Franco_1969.jpg/320px-Francisco_Franco_1969.jpg",
+      "imatge_alt": "Francisco Franco, dictador d'Espanya (1939-1975)",
+      "opcions_reals": [
+        { "text": "Francisco Franco", "correcta": true },
+        { "text": "Emilio Mola", "correcta": false },
+        { "text": "Gonzalo Queipo de Llano", "correcta": false }
+      ],
+      "explicacio": "Francisco Franco va ser el general que va liderar el cop d'estat i que, gràcies al suport alemany i italià i a la mort dels altres generals conspiradors (Sanjurjo i Mola), es va convertir en el cap únic del bàndol nacional i en el Caudillo d'Espanya fins al 1975.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Francisco_Franco"
+    },
+    {
+      "id": 33,
+      "pregunta": "Quin era el nom del partit únic del règim franquista, resultat de la fusió de la Falange i els carlins?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Francisco_Franco_1969.jpg/320px-Francisco_Franco_1969.jpg",
+      "imatge_alt": "Franco saludant amb el braç alçat, la salutació feixista adoptada pel règim",
+      "opcions_reals": [
+        { "text": "Falange Española Tradicionalista y de las JONS", "correcta": true },
+        { "text": "Partido Popular Español", "correcta": false },
+        { "text": "Unión Nacional Española", "correcta": false }
+      ],
+      "explicacio": "Franco va fusionar per decret el 1937 la Falange Española de José Antonio Primo de Rivera i les JONS amb els carlins (Comunión Tradicionalista) per crear el partit únic del règim: Falange Española Tradicionalista y de las JONS. Adoptava la camisa blava i la salutació feixista amb el braç alçat.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Falange_Espanyola_Tradicionalista_i_de_les_JONS"
+    },
+    {
+      "id": 34,
+      "pregunta": "Quines forces socials i polítiques defensaven el bàndol republicà durant la Guerra Civil?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Republican_militia_women.jpg/320px-Republican_militia_women.jpg",
+      "imatge_alt": "Milicianes republicanes durant la Guerra Civil Espanyola",
+      "opcions_reals": [
+        { "text": "Socialistes, comunistes, anarquistes, republicans i regionalistes", "correcta": true },
+        { "text": "Militars, Església i grans terratinents", "correcta": false },
+        { "text": "Falangistes, carlins i monàrquics", "correcta": false }
+      ],
+      "explicacio": "El bàndol republicà aplegava una àmplia coalició: republicans (Izquierda Republicana, ERC), socialistes (PSOE-UGT), comunistes (PCE), anarquistes (CNT-FAI), i els governs autònoms basc i català. La seva diversitat ideològica va ser una font de força però també de conflictes interns.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/B%C3%A0ndol_republic%C3%A0_(Guerra_Civil_Espanyola)"
+    },
+    {
+      "id": 35,
+      "pregunta": "Quin organisme va crear la CNT i altres forces d'esquerra a Catalunya per organitzar la resistència antifeixista just després del 18 de juliol de 1936?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Republican_militia_women.jpg/320px-Republican_militia_women.jpg",
+      "imatge_alt": "Milícies antifeixistes a Barcelona, juliol de 1936",
+      "opcions_reals": [
+        { "text": "El Comitè Central de Milícies Antifeixistes (CCMA)", "correcta": true },
+        { "text": "El Comitè Executiu Popular de Catalunya", "correcta": false },
+        { "text": "La Junta de Defensa de la República", "correcta": false }
+      ],
+      "explicacio": "El Comitè Central de Milícies Antifeixistes (CCMA) va ser creat a Barcelona just després del fracàs del cop d'estat per organitzar les voluntaris de guerra i controlar l'ordre públic. Era dominat pels anarquistes de la CNT-FAI, que van tenir una influència enorme en els primers mesos de la guerra.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Comit%C3%A8_Central_de_Mil%C3%ADcies_Antifeixistes_de_Catalunya"
+    },
+    {
+      "id": 36,
+      "pregunta": "En el context de la revolució social del 1936, que van fer els comitès obrers a les fàbriques i empreses de les zones republicanes?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Republican_militia_women.jpg/320px-Republican_militia_women.jpg",
+      "imatge_alt": "Treballadors durant el procés de col·lectivització a Catalunya",
+      "opcions_reals": [
+        { "text": "Les van col·lectivitzar (posar sota control obrer)", "correcta": true },
+        { "text": "Les van nacionalitzar i transferir al govern central", "correcta": false },
+        { "text": "Les van tancar per mobilitzar tots els treballadors al front", "correcta": false }
+      ],
+      "explicacio": "El sector radical de l'esquerra (especialment els anarquistes de la CNT) va aprofitar el caos de la guerra per dur a terme una revolució social: els comitès obrers van col·lectivitzar fàbriques, transports i comerços, posant-los sota gestió dels treballadors. A Catalunya es va crear un Decret de Col·lectivitzacions.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Col%C2%B7lectivitzacions_a_Catalunya"
+    },
+    {
+      "id": 37,
+      "pregunta": "Quina va ser la primera gran batalla en la que el bàndol republicà va frenar l'avanç franquista, el tardor de 1936?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Siege_of_Madrid.jpg/320px-Siege_of_Madrid.jpg",
+      "imatge_alt": "Defensa de Madrid durant la Batalla de Madrid (1936-1937)",
+      "opcions_reals": [
+        { "text": "La Batalla de Madrid (novembre 1936)", "correcta": true },
+        { "text": "La Batalla de l'Ebre (1938)", "correcta": false },
+        { "text": "La Batalla del Jarama (1937)", "correcta": false }
+      ],
+      "explicacio": "A la Batalla de Madrid (novembre 1936), les tropes franquistes van arribar a les portes de la capital però no van poder conquerir-la, gràcies a la resistència popular, l'arribada de les Brigades Internacionals i el material soviètic. La República va traslladar el seu govern a València.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Batalla_de_Madrid"
+    },
+    {
+      "id": 38,
+      "pregunta": "On va traslladar el govern de la República la seva seu quan les tropes franquistes van arribar a les portes de Madrid?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Siege_of_Madrid.jpg/320px-Siege_of_Madrid.jpg",
+      "imatge_alt": "Cartell de defensa de Madrid durant el setge franquista",
+      "opcions_reals": [
+        { "text": "A València", "correcta": true },
+        { "text": "A Barcelona", "correcta": false },
+        { "text": "A Bilbao", "correcta": false }
+      ],
+      "explicacio": "El novembre de 1936, amb l'exèrcit franquista assetjant Madrid, el govern republicà va traslladar la seva seu a València, on va romandre fins al novembre de 1937, quan es va traslladar de nou, aquest cop a Barcelona.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Batalla_de_Madrid"
+    },
+    {
+      "id": 39,
+      "pregunta": "Quin va ser el resultat de la Batalla del Nord (abril-desembre de 1937)?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Guernica_bombing.jpg/320px-Guernica_bombing.jpg",
+      "imatge_alt": "Devastació de Guernica, bombardejada durant la Batalla del Nord",
+      "opcions_reals": [
+        { "text": "La caiguda del front basc, Cantàbria i Astúries en mans franquistes", "correcta": true },
+        { "text": "La victòria republicana i la recuperació del territori del nord", "correcta": false },
+        { "text": "La intervenció directa de França en suport de la República", "correcta": false }
+      ],
+      "explicacio": "La Batalla del Nord (1937) va suposar la caiguda successiva del front basc (juny-octubre 1937), Cantàbria i Astúries. Va ser durant aquesta ofensiva que Guernica va ser bombardejada per l'aviació nazi alemanya (la Legió Còndor) el 26 d'abril de 1937.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Batalla_del_Nord"
+    },
+    {
+      "id": 40,
+      "pregunta": "Quin famós bombardeig aeri va cometre l'aviació nazi alemanya (Legió Còndor) contra una població civil basca el 26 d'abril de 1937?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/en/7/74/PicassoGuernica.jpg",
+      "imatge_alt": "Guernica (1937), el famós quadre de Pablo Picasso en protesta pel bombardeig",
+      "opcions_reals": [
+        { "text": "El bombardeig de Guernica", "correcta": true },
+        { "text": "El bombardeig del barri de la Barceloneta", "correcta": false },
+        { "text": "El bombardeig del Port de Bilbao", "correcta": false }
+      ],
+      "explicacio": "El 26 d'abril de 1937, la Legió Còndor (aviació nazi alemanya) i l'Aviazione Legionaria italiana van bombardejar Guernica, la capital espiritual del País Basc, causant centenars de morts civils. Pablo Picasso va immortalitzar la tragèdia en el seu famós quadre Guernica (1937).",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Bombardeig_de_Guernica"
+    },
+    {
+      "id": 41,
+      "pregunta": "Quan es va produir la Batalla de l'Ebre, la batalla més gran i decisiva de tota la Guerra Civil Espanyola?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Batalla_del_Ebro.jpg/320px-Batalla_del_Ebro.jpg",
+      "imatge_alt": "Soldats republicans creuant el riu Ebre durant la batalla del 1938",
+      "opcions_reals": [
+        { "text": "Juliol-octubre de 1938", "correcta": true },
+        { "text": "Tardor de 1937", "correcta": false },
+        { "text": "Febrer-abril de 1939", "correcta": false }
+      ],
+      "explicacio": "La Batalla de l'Ebre (juliol-novembre de 1938) va ser la batalla més gran i sagnant de la Guerra Civil. L'exèrcit republicà va creuar el riu Ebre per sorpresa, però finalment va ser derrotat. Aquesta derrota va obrir el camí a la conquesta franquista de Catalunya.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Batalla_de_l%27Ebre"
+    },
+    {
+      "id": 42,
+      "pregunta": "Quin dia va finalitzar oficialmente la Guerra Civil Espanyola amb la victòria del bàndol franquista?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Francisco_Franco_1969.jpg/320px-Francisco_Franco_1969.jpg",
+      "imatge_alt": "Francisco Franco, vencedor de la Guerra Civil",
+      "opcions_reals": [
+        { "text": "1 d'abril de 1939", "correcta": true },
+        { "text": "1 de febrer de 1939", "correcta": false },
+        { "text": "18 de juliol de 1939", "correcta": false }
+      ],
+      "explicacio": "L'1 d'abril de 1939, Franco va emetre el seu últim comunicat de guerra anunciant la victòria total del bàndol nacional. La guerra havia durat gairebé tres anys i havia causat centenars de milers de morts i l'exili de milers de republicans.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Guerra_Civil_Espanyola"
+    },
+    {
+      "id": 43,
+      "pregunta": "Com s'anomenen els joves reclutats en les últimes fases de la guerra, molts d'ells menors d'edat, que van ser enviats al front sense preparació?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Batalla_del_Ebro.jpg/320px-Batalla_del_Ebro.jpg",
+      "imatge_alt": "Joves soldats republicans durant la Batalla de l'Ebre",
+      "opcions_reals": [
+        { "text": "La «lleva del biberó»", "correcta": true },
+        { "text": "Les «Brigades de Xoc Juvenil»", "correcta": false },
+        { "text": "Els «voluntaris republicans»", "correcta": false }
+      ],
+      "explicacio": "La «lleva del biberó» fa referència als joves nascuts entre 1920 i 1921 que van ser mobilitzats per la República el 1938, quan els recursos humans estaven esgotats. Alguns tenien 17 anys. Van ser enviats a la línia de foc sense suficient preparació, i molts van morir a la Batalla de l'Ebre.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Lleva_del_biber%C3%B3"
+    },
+    {
+      "id": 44,
+      "pregunta": "Quin pacte van signar les democràcies occidentals (França, Gran Bretanya) davant la Guerra Civil Espanyola, deixant la República sense ajuda oficial?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/League_of_Nations_Commission.jpg/320px-League_of_Nations_Commission.jpg",
+      "imatge_alt": "Reunió de la Comissió de No-Intervenció a Londres",
+      "opcions_reals": [
+        { "text": "El Pacte de No-Intervenció", "correcta": true },
+        { "text": "El Tractat de Versalles", "correcta": false },
+        { "text": "El Pacte de la Societat de Nacions", "correcta": false }
+      ],
+      "explicacio": "El Comitè de No-Intervenció (1936) va reunir 27 països europeus que es van comprometre a no intervenir en la Guerra Civil. A la pràctica, Alemanya i Itàlia van ignorar el pacte i van ajudar Franco, mentre França i Gran Bretanya el respectaven, deixant la República sense suport oficial occidental.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Comit%C3%A8_de_No-Intervenci%C3%B3"
+    },
+    {
+      "id": 45,
+      "pregunta": "Quines potències van donar suport militar al bàndol franquista durant la Guerra Civil, usant el conflicte per provar el seu armament?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/en/7/74/PicassoGuernica.jpg",
+      "imatge_alt": "Guernica de Picasso, símbol del paper destructor de l'aviació nazi a la guerra",
+      "opcions_reals": [
+        { "text": "Alemanya nazi i la Itàlia feixista de Mussolini", "correcta": true },
+        { "text": "França i el Regne Unit", "correcta": false },
+        { "text": "Portugal i els Estats Units", "correcta": false }
+      ],
+      "explicacio": "Alemanya (Hitler) i Itàlia (Mussolini) van donar suport al bàndol franquista enviant tropes, avions i material de guerra. La Legió Còndor alemanya va bombardejar Guernica. Van aprofitar la guerra per provar el seu armament i tàctiques militars, que després usarien a la Segona Guerra Mundial.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Intervenci%C3%B3_estrangera_en_la_Guerra_Civil_Espanyola"
+    },
+    {
+      "id": 46,
+      "pregunta": "Quin país va donar suport a la República Espanyola per afinitat ideològica, enviant-hi material militar i consellers?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Republican_militia_women.jpg/320px-Republican_militia_women.jpg",
+      "imatge_alt": "Milicians republicans amb armament d'origen soviètic",
+      "opcions_reals": [
+        { "text": "La Unió Soviètica (URSS)", "correcta": true },
+        { "text": "França", "correcta": false },
+        { "text": "Mèxic", "correcta": false }
+      ],
+      "explicacio": "La URSS va donar suport a la República per afinitat ideològica (lluita antifeixista), enviant-hi armes, tancs, avions i assessors militars. A canvi, la República va enviar les reserves d'or del Banc d'Espanya a Moscou (l'«or de Moscou»). La influència comunista va créixer molt durant la guerra.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Intervenci%C3%B3_soviètica_en_la_Guerra_Civil_Espanyola"
+    },
+    {
+      "id": 47,
+      "pregunta": "Quants voluntaris estrangers aproximadament van integrar les Brigades Internacionals per lluitar en defensa de la República?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Abraham_lincoln_brigade.jpg/320px-Abraham_lincoln_brigade.jpg",
+      "imatge_alt": "La Brigada Abraham Lincoln, voluntaris nord-americans de les Brigades Internacionals",
+      "opcions_reals": [
+        { "text": "Uns 35.000-40.000 voluntaris de tot el món", "correcta": true },
+        { "text": "Uns 5.000 voluntaris", "correcta": false },
+        { "text": "Uns 300.000 voluntaris", "correcta": false }
+      ],
+      "explicacio": "Les Brigades Internacionals van ser unitats militars formades per voluntaris d'esquerres de tot el món (uns 35.000-40.000) que van venir a Espanya a lluitar en defensa de la República antifeixista. Hi havia nord-americans, britànics, francesos, alemanys exiliats, italians antifeixistes, etc.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Brigades_Internacionals"
+    },
+    {
+      "id": 48,
+      "pregunta": "Quines competències tenia la Generalitat de Catalunya segons l'Estatut d'Autonomia de 1932?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Francesc_Maci%C3%A0.jpg/320px-Francesc_Maci%C3%A0.jpg",
+      "imatge_alt": "Francesc Macià amb membres del govern de la Generalitat",
+      "opcions_reals": [
+        { "text": "Cultura, educació, ordre públic i Tribunal de Cassació propi", "correcta": true },
+        { "text": "Exèrcit propi, política exterior i moneda pròpia", "correcta": false },
+        { "text": "Únicament la gestió cultural i lingüística", "correcta": false }
+      ],
+      "explicacio": "L'Estatut de Núria (1932) atorgava a la Generalitat competències en matèries com la cultura, l'educació, l'ordre públic, la hisenda i creava un Tribunal de Cassació propi. El català tenia cooficialitat amb el castellà a Catalunya.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Estatut_de_N%C3%BAria"
+    },
+    {
+      "id": 49,
+      "pregunta": "Quin va ser el bàndol que va controlar la major part del territori i dels recursos industrials en esclatar la guerra el 1936?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Guerra_civil_espa%C3%B1ola.jpg/320px-Guerra_civil_espa%C3%B1ola.jpg",
+      "imatge_alt": "Mapa que mostra el control del territori durant la Guerra Civil",
+      "opcions_reals": [
+        { "text": "El bàndol republicà (zones industrials del nord i Catalunya)", "correcta": true },
+        { "text": "El bàndol franquista des del primer moment", "correcta": false },
+        { "text": "Cap dels dos bàndols: el territori estava equitativament dividit", "correcta": false }
+      ],
+      "explicacio": "En esclatar la guerra, la República controlava les principals zones industrials (Catalunya, el País Basc, Astúries), la major part de la flota, les reserves d'or i la capital. El bàndol rebel (franquista) controlava el Marroc i zones agrícoles de Castella, Navarra i Galícia, però tenia millors forces militars.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Guerra_Civil_Espanyola"
+    },
+    {
+      "id": 50,
+      "pregunta": "Entre quins mesos es va produir l'ocupació franquista de Catalunya, que va significar l'expulsió del govern de la Generalitat?",
+      "imatge": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Llu%C3%ADs_Companys.jpg/320px-Llu%C3%ADs_Companys.jpg",
+      "imatge_alt": "Lluís Companys, president de la Generalitat exiliat i posteriorment afusellat",
+      "opcions_reals": [
+        { "text": "Entre novembre de 1938 i febrer de 1939", "correcta": true },
+        { "text": "El juliol de 1936, en esclatar la guerra", "correcta": false },
+        { "text": "L'estiu de 1937, després de la caiguda del front nord", "correcta": false }
+      ],
+      "explicacio": "Després de la derrota a la Batalla de l'Ebre, les tropes franquistes van avançar ràpidament per Catalunya: Barcelona va caure el 26 de gener de 1939 i Catalunya va ser completament ocupada el febrer de 1939. El president Companys i el govern de la Generalitat van marxar a l'exili a França.",
+      "enllac_info": "https://ca.wikipedia.org/wiki/Caiguda_de_Catalunya"
+    }
+  ]
+}
